@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ShadowCrawl is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://run.tools/
+ShadowCrawl is an open-source (MIT) Model Context Protocol server published by the DevsHero GitHub organization that gives AI agents stealth web search and scraping, anti-bot handling and research memory. It is listed in the official MCP registry as io.github.DevsHero/shadow-crawl, with a remote endpoint hosted under the run.tools domain. The source repository now redirects to cortex-works/cortex-scout, described as a Rust web extraction and browser automation engine for AI agents.
+
+**Areas:** Company · MCP · Model Context Protocol · Web Scraping · Web Search · AI Agents · Open Source · Rust
+
+## ShadowCrawl on APIs.io
+
+Everything profiled for ShadowCrawl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/run-tools/](https://apis.io/providers/run-tools/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [ShadowCrawl (Cortex Scout) MCP Server](https://apis.io/apis/run-tools/shadowcrawl-cortex-scout-mcp-server/) — Open-source (MIT) Rust Model Context Protocol server for AI agents providing anti-bot web search, scraping, browser automation and deep research. Runs…
+- [ShadowCrawl API](https://apis.io/apis/run-tools/run-tools-api/) — ShadowCrawl API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiProjectsProjectJobsZipResponse](https://apis.io/schemas/run-tools/run-tools-get-api-projects-project-jobs-zip-response/)
+- [GetApiPublicPagesProjectSlugBlocksFirstblockTasksZipResponse](https://apis.io/schemas/run-tools/run-tools-get-api-public-pages-project-slug-blocks-firstblock-tasks-zip-response/)
+- [PostApiProjectsIdPagePreviewsRequest](https://apis.io/schemas/run-tools/run-tools-post-api-projects-id-page-previews-request/)
+- [PostApiProjectsIdPagePreviewsResponse](https://apis.io/schemas/run-tools/run-tools-post-api-projects-id-page-previews-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Run Tools Context](https://apis.io/jsonld/run-tools/run-tools-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ShadowCrawl API Rules](https://apis.io/rules/run-tools/run-tools-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ShadowCrawl Authentication](https://apis.io/security/run-tools/run-tools-authentication/)
+- [ShadowCrawl Domain Security](https://apis.io/security/run-tools/run-tools-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ShadowCrawl Plans Pricing](https://apis.io/plans/run-tools/run-tools-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ShadowCrawl Rate Limits](https://apis.io/rate-limits/run-tools/run-tools-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://run.tools/)
+- [Getting started](https://hatchery.build/docs/quickstart)
+- [API reference](https://hatchery.build/docs)
+- [Blog](https://hatchery.build/blog)
+- [Terms of service](https://hatchery.build/terms)
+- [Privacy policy](https://hatchery.build/privacy)
+- [GitHub](https://github.com/DevsHero)
+
+## API Evangelist rating
+
+**Kin Score 42.5** — developing · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 49.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 35.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/run-tools/](https://apis.io/providers/run-tools/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ShadowCrawl: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/run-tools/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
